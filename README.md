@@ -1,0 +1,2 @@
+# privacidad
+politica privacidad
